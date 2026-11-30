@@ -53,6 +53,7 @@ Whether architecting complex systems or tackling 60K+ mountain trails, I maintai
 
 ## Latest Blog Posts
 <!-- BLOG-ARTICLES:START -->
+- [Fed Up with Ads, I Built Bare Sudoku: How Much Did I Earn?](https://devdiscipline.com/posts/fed-up-with-ads-i-built-bare-sudoku)
 - [App With 13 Data Types Passed App Store Review First Time (2026)](https://devdiscipline.com/posts/app-with-13-data-types-app-store-approval)
 - [Runarchy Running Club App: Live Map, SOS, Badges](https://devdiscipline.com/posts/runarchy-running-club-app)
 - [The Last of Us Show vs Game Differences: Seasons 1 and 2 vs Part I and Part II](https://devdiscipline.com/posts/the-last-of-us-show-vs-game-differences)
@@ -62,7 +63,6 @@ Whether architecting complex systems or tackling 60K+ mountain trails, I maintai
 - [How I Earned My PSM I Certificate #2: The Training We Took and Our Trainer's Books](https://devdiscipline.com/posts/how-i-earned-my-psm-i-certificate-2-the-training-we-took-and-our)
 - [How I Earned My PSM I Certificate #1: What Is Scrum?](https://devdiscipline.com/posts/how-i-earned-my-psm-i-certificate-1-what-is-scrum)
 - [Two Months of Yarış Radarı: Proud Moments and Mistakes](https://devdiscipline.com/posts/two-months-of-yaris-radari-proud-moments-and-mistakes)
-- [A Principal Who Made a Difference 4: You'll Not Have My Blessing](https://devdiscipline.com/posts/a-principal-who-made-a-difference-4-you-ll-not-have-blessing)
 <!-- BLOG-ARTICLES:END -->
 
 [More on devdiscipline.com](https://devdiscipline.com)
